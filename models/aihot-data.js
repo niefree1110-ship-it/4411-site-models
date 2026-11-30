@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/11/29 16:14:05",
- "verified": "2026-11-29",
+ "updated": "2026/11/30 17:20:45",
+ "verified": "2026-11-30",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -163,7 +163,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 71.7
+   "score": 71.6
   },
   {
    "slug": "claude-opus-5",
@@ -345,7 +345,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.0
+   "score": 64.1
   },
   {
    "slug": "kimi-k-3",
@@ -358,7 +358,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.8
+   "score": 63.9
   },
   {
    "slug": "claude-haiku-5-5",
