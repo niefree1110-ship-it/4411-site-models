@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/11/30 17:20:45",
- "verified": "2026-11-30",
+ "updated": "2026/12/02 00:56:59",
+ "verified": "2026-12-01",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -101,6 +101,19 @@ window.AIHOT = {
    "score": 73.1
   },
   {
+   "slug": "gpt-6-2-sol",
+   "rank": 0,
+   "name": "",
+   "vendor": "OpenAI",
+   "date": "2026-11-17",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 72.8
+  },
+  {
    "slug": "claude-fable-5-1",
    "rank": 0,
    "name": "",
@@ -125,19 +138,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 72.5
-  },
-  {
-   "slug": "gpt-6-2-sol",
-   "rank": 0,
-   "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-11-17",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 72.2
   },
   {
    "slug": "claude-sonnet-5-5",
@@ -345,7 +345,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.1
+   "score": 64.0
   },
   {
    "slug": "kimi-k-3",
@@ -521,7 +521,7 @@ window.AIHOT = {
    "rank": 0,
    "name": "",
    "vendor": "StepFun",
-   "date": "2026-09-18",
+   "date": "2026-11-30",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -579,7 +579,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 59.2
+   "score": 59.3
   },
   {
    "slug": "muse-spark-1-2",
@@ -605,7 +605,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 59.1
+   "score": 59.0
   },
   {
    "slug": "grok-4-5",
@@ -669,35 +669,18 @@ window.AIHOT = {
   },
   "events": [
    {
-    "date": "2026-10-28",
+    "date": "2026-12-02",
     "types": [
-     "额度重置"
+     "待生效"
     ],
-    "url": "https://aihot.news/codex-reset/history/2026-10-28"
-   },
-   {
-    "date": "2026-11-01",
-    "types": [
-     "发重置卡"
-    ],
-    "url": "https://aihot.news/codex-reset/history/2026-11-01"
-   },
-   {
-    "date": "2026-11-02",
-    "types": [
-     "发重置卡"
-    ],
-    "url": "https://aihot.news/codex-reset/history/2026-11-02"
-   },
-   {
-    "date": "2026-11-26",
-    "types": [
-     "发重置卡"
-    ],
-    "url": "https://aihot.news/codex-reset/history/2026-11-26"
+    "url": "https://aihot.news/codex-reset/history/2026-12-02"
    }
   ],
   "history": [
+   {
+    "date": "2026-12-02",
+    "url": "https://aihot.news/codex-reset/history/2026-12-02"
+   },
    {
     "date": "2026-11-26",
     "url": "https://aihot.news/codex-reset/history/2026-11-26"
@@ -939,146 +922,6 @@ window.AIHOT = {
     "url": "https://aihot.news/codex-reset/history/2026-04-17"
    },
    {
-    "date": "2026-10-26",
-    "url": "https://aihot.news/codex-reset/history/2026-10-26"
-   },
-   {
-    "date": "2026-10-27",
-    "url": "https://aihot.news/codex-reset/history/2026-10-27"
-   },
-   {
-    "date": "2026-10-28",
-    "url": "https://aihot.news/codex-reset/history/2026-10-28"
-   },
-   {
-    "date": "2026-10-29",
-    "url": "https://aihot.news/codex-reset/history/2026-10-29"
-   },
-   {
-    "date": "2026-10-30",
-    "url": "https://aihot.news/codex-reset/history/2026-10-30"
-   },
-   {
-    "date": "2026-10-31",
-    "url": "https://aihot.news/codex-reset/history/2026-10-31"
-   },
-   {
-    "date": "2026-11-01",
-    "url": "https://aihot.news/codex-reset/history/2026-11-01"
-   },
-   {
-    "date": "2026-11-02",
-    "url": "https://aihot.news/codex-reset/history/2026-11-02"
-   },
-   {
-    "date": "2026-11-03",
-    "url": "https://aihot.news/codex-reset/history/2026-11-03"
-   },
-   {
-    "date": "2026-11-04",
-    "url": "https://aihot.news/codex-reset/history/2026-11-04"
-   },
-   {
-    "date": "2026-11-05",
-    "url": "https://aihot.news/codex-reset/history/2026-11-05"
-   },
-   {
-    "date": "2026-11-06",
-    "url": "https://aihot.news/codex-reset/history/2026-11-06"
-   },
-   {
-    "date": "2026-11-07",
-    "url": "https://aihot.news/codex-reset/history/2026-11-07"
-   },
-   {
-    "date": "2026-11-08",
-    "url": "https://aihot.news/codex-reset/history/2026-11-08"
-   },
-   {
-    "date": "2026-11-09",
-    "url": "https://aihot.news/codex-reset/history/2026-11-09"
-   },
-   {
-    "date": "2026-11-10",
-    "url": "https://aihot.news/codex-reset/history/2026-11-10"
-   },
-   {
-    "date": "2026-11-11",
-    "url": "https://aihot.news/codex-reset/history/2026-11-11"
-   },
-   {
-    "date": "2026-11-12",
-    "url": "https://aihot.news/codex-reset/history/2026-11-12"
-   },
-   {
-    "date": "2026-11-13",
-    "url": "https://aihot.news/codex-reset/history/2026-11-13"
-   },
-   {
-    "date": "2026-11-14",
-    "url": "https://aihot.news/codex-reset/history/2026-11-14"
-   },
-   {
-    "date": "2026-11-15",
-    "url": "https://aihot.news/codex-reset/history/2026-11-15"
-   },
-   {
-    "date": "2026-11-16",
-    "url": "https://aihot.news/codex-reset/history/2026-11-16"
-   },
-   {
-    "date": "2026-11-17",
-    "url": "https://aihot.news/codex-reset/history/2026-11-17"
-   },
-   {
-    "date": "2026-11-18",
-    "url": "https://aihot.news/codex-reset/history/2026-11-18"
-   },
-   {
-    "date": "2026-11-19",
-    "url": "https://aihot.news/codex-reset/history/2026-11-19"
-   },
-   {
-    "date": "2026-11-20",
-    "url": "https://aihot.news/codex-reset/history/2026-11-20"
-   },
-   {
-    "date": "2026-11-21",
-    "url": "https://aihot.news/codex-reset/history/2026-11-21"
-   },
-   {
-    "date": "2026-11-22",
-    "url": "https://aihot.news/codex-reset/history/2026-11-22"
-   },
-   {
-    "date": "2026-11-23",
-    "url": "https://aihot.news/codex-reset/history/2026-11-23"
-   },
-   {
-    "date": "2026-11-24",
-    "url": "https://aihot.news/codex-reset/history/2026-11-24"
-   },
-   {
-    "date": "2026-11-25",
-    "url": "https://aihot.news/codex-reset/history/2026-11-25"
-   },
-   {
-    "date": "2026-11-26",
-    "url": "https://aihot.news/codex-reset/history/2026-11-26"
-   },
-   {
-    "date": "2026-11-27",
-    "url": "https://aihot.news/codex-reset/history/2026-11-27"
-   },
-   {
-    "date": "2026-11-28",
-    "url": "https://aihot.news/codex-reset/history/2026-11-28"
-   },
-   {
-    "date": "2026-11-29",
-    "url": "https://aihot.news/codex-reset/history/2026-11-29"
-   },
-   {
     "date": "2026-11-30",
     "url": "https://aihot.news/codex-reset/history/2026-11-30"
    },
@@ -1105,11 +948,123 @@ window.AIHOT = {
    {
     "date": "2026-12-06",
     "url": "https://aihot.news/codex-reset/history/2026-12-06"
+   },
+   {
+    "date": "2026-12-07",
+    "url": "https://aihot.news/codex-reset/history/2026-12-07"
+   },
+   {
+    "date": "2026-12-08",
+    "url": "https://aihot.news/codex-reset/history/2026-12-08"
+   },
+   {
+    "date": "2026-12-09",
+    "url": "https://aihot.news/codex-reset/history/2026-12-09"
+   },
+   {
+    "date": "2026-12-10",
+    "url": "https://aihot.news/codex-reset/history/2026-12-10"
+   },
+   {
+    "date": "2026-12-11",
+    "url": "https://aihot.news/codex-reset/history/2026-12-11"
+   },
+   {
+    "date": "2026-12-12",
+    "url": "https://aihot.news/codex-reset/history/2026-12-12"
+   },
+   {
+    "date": "2026-12-13",
+    "url": "https://aihot.news/codex-reset/history/2026-12-13"
+   },
+   {
+    "date": "2026-12-14",
+    "url": "https://aihot.news/codex-reset/history/2026-12-14"
+   },
+   {
+    "date": "2026-12-15",
+    "url": "https://aihot.news/codex-reset/history/2026-12-15"
+   },
+   {
+    "date": "2026-12-16",
+    "url": "https://aihot.news/codex-reset/history/2026-12-16"
+   },
+   {
+    "date": "2026-12-17",
+    "url": "https://aihot.news/codex-reset/history/2026-12-17"
+   },
+   {
+    "date": "2026-12-18",
+    "url": "https://aihot.news/codex-reset/history/2026-12-18"
+   },
+   {
+    "date": "2026-12-19",
+    "url": "https://aihot.news/codex-reset/history/2026-12-19"
+   },
+   {
+    "date": "2026-12-20",
+    "url": "https://aihot.news/codex-reset/history/2026-12-20"
+   },
+   {
+    "date": "2026-12-21",
+    "url": "https://aihot.news/codex-reset/history/2026-12-21"
+   },
+   {
+    "date": "2026-12-22",
+    "url": "https://aihot.news/codex-reset/history/2026-12-22"
+   },
+   {
+    "date": "2026-12-23",
+    "url": "https://aihot.news/codex-reset/history/2026-12-23"
+   },
+   {
+    "date": "2026-12-24",
+    "url": "https://aihot.news/codex-reset/history/2026-12-24"
+   },
+   {
+    "date": "2026-12-25",
+    "url": "https://aihot.news/codex-reset/history/2026-12-25"
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://aihot.news/codex-reset/history/2026-12-26"
+   },
+   {
+    "date": "2026-12-27",
+    "url": "https://aihot.news/codex-reset/history/2026-12-27"
+   },
+   {
+    "date": "2026-12-28",
+    "url": "https://aihot.news/codex-reset/history/2026-12-28"
+   },
+   {
+    "date": "2026-12-29",
+    "url": "https://aihot.news/codex-reset/history/2026-12-29"
+   },
+   {
+    "date": "2026-12-30",
+    "url": "https://aihot.news/codex-reset/history/2026-12-30"
+   },
+   {
+    "date": "2026-12-31",
+    "url": "https://aihot.news/codex-reset/history/2026-12-31"
+   },
+   {
+    "date": "2027-01-01",
+    "url": "https://aihot.news/codex-reset/history/2027-01-01"
+   },
+   {
+    "date": "2027-01-02",
+    "url": "https://aihot.news/codex-reset/history/2027-01-02"
+   },
+   {
+    "date": "2027-01-03",
+    "url": "https://aihot.news/codex-reset/history/2027-01-03"
    }
   ],
   "notice": {
    "title": "等待重置卡到账",
-   "window": "以官方公告为准",
+   "window": "今天 08:00 – 10:00",
    "quote": "",
    "note": "模型推算：原话只说周四；参考以往重置多在太平洋时间傍晚落地。原帖未说明适用范围，卡片余额以 Codex 内显示为准。"
   }
