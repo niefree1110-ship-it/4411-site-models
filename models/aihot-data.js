@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/02 00:56:59",
- "verified": "2026-12-01",
+ "updated": "2026/12/03 06:18:43",
+ "verified": "2026-12-02",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -72,7 +72,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 74.8
+   "score": 74.9
   },
   {
    "slug": "gpt-6-astra",
@@ -137,7 +137,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.5
+   "score": 72.6
   },
   {
    "slug": "claude-sonnet-5-5",
@@ -241,7 +241,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.8
+   "score": 67.9
   },
   {
    "slug": "gpt-5-6-sol",
@@ -267,7 +267,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.4
+   "score": 66.5
   },
   {
    "slug": "gpt-6-sol",
@@ -306,7 +306,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 65.3
+   "score": 65.4
   },
   {
    "slug": "muse-spark-1-3",
@@ -319,7 +319,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.7
+   "score": 64.8
   },
   {
    "slug": "grok-4-7",
@@ -345,7 +345,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.0
+   "score": 64.1
   },
   {
    "slug": "kimi-k-3",
@@ -449,7 +449,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.4
+   "score": 62.5
   },
   {
    "slug": "grok-4-6",
@@ -475,7 +475,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.1
+   "score": 62.2
   },
   {
    "slug": "qwen-3-8-max",
@@ -488,7 +488,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.1
+   "score": 62.2
   },
   {
    "slug": "deepseek-v-4-1-flash",
@@ -501,7 +501,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.0
+   "score": 62.1
   },
   {
    "slug": "gemini-3-7-flash",
@@ -540,7 +540,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 60.0
+   "score": 60.1
   },
   {
    "slug": "qwen-3-8-flash-next",
@@ -605,7 +605,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 59.0
+   "score": 59.1
   },
   {
    "slug": "grok-4-5",
@@ -662,16 +662,16 @@ window.AIHOT = {
  ],
  "resets": {
   "stats": {
-   "近 90 天额度重置": "16 次",
-   "近 90 天发重置卡": "12 次",
-   "通常间隔": "2 天",
-   "上次额度重置": "10月28日"
+   "近 90 天额度重置": "17 次",
+   "近 90 天发重置卡": "11 次",
+   "通常间隔": "2.2 天",
+   "上次额度重置": "12月2日"
   },
   "events": [
    {
     "date": "2026-12-02",
     "types": [
-     "待生效"
+     "额度重置"
     ],
     "url": "https://aihot.news/codex-reset/history/2026-12-02"
    }
@@ -1064,7 +1064,7 @@ window.AIHOT = {
   ],
   "notice": {
    "title": "等待重置卡到账",
-   "window": "今天 08:00 – 10:00",
+   "window": "以官方公告为准",
    "quote": "",
    "note": "模型推算：原话只说周四；参考以往重置多在太平洋时间傍晚落地。原帖未说明适用范围，卡片余额以 Codex 内显示为准。"
   }
