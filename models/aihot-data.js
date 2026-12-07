@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/06 16:28:22",
- "verified": "2026-12-06",
+ "updated": "2026/12/07 17:19:43",
+ "verified": "2026-12-07",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -662,7 +662,7 @@ window.AIHOT = {
  ],
  "resets": {
   "stats": {
-   "近 90 天额度重置": "18 次",
+   "近 90 天额度重置": "17 次",
    "近 90 天发重置卡": "10 次",
    "通常间隔": "2 天",
    "上次额度重置": "12月3日"
