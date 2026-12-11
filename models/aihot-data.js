@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/10 22:58:34",
- "verified": "2026-12-10",
+ "updated": "2026/12/11 23:59:43",
+ "verified": "2026-12-11",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -20,7 +20,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 79.4
+   "score": 79.5
   },
   {
    "slug": "gemini-4-neon",
@@ -33,7 +33,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 77.1
+   "score": 77.2
   },
   {
    "slug": "gemini-4-carbon",
@@ -46,7 +46,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.8
+   "score": 76.0
   },
   {
    "slug": "claude-opus-5-5",
@@ -59,7 +59,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.6
+   "score": 75.7
   },
   {
    "slug": "gpt-6-2-astra",
@@ -72,7 +72,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 74.8
+   "score": 75.0
   },
   {
    "slug": "gpt-6-astra",
@@ -85,7 +85,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 74.0
+   "score": 74.1
   },
   {
    "slug": "gemini-4-hydrogen",
@@ -98,7 +98,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 73.3
+   "score": 73.5
   },
   {
    "slug": "claude-fable-5-1",
@@ -124,7 +124,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 73.2
+   "score": 73.3
   },
   {
    "slug": "gpt-6-2-sol",
@@ -137,7 +137,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 73.2
+   "score": 73.3
   },
   {
    "slug": "gpt-6-1-sol",
@@ -150,7 +150,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.5
+   "score": 72.6
   },
   {
    "slug": "gemini-4-argon",
@@ -163,7 +163,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 71.5
+   "score": 71.6
   },
   {
    "slug": "claude-opus-5",
@@ -176,33 +176,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 70.2
-  },
-  {
-   "slug": "gpt-6-1-terra",
-   "rank": 0,
-   "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-10-26",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 69.1
-  },
-  {
-   "slug": "qwen-4-max",
-   "rank": 0,
-   "name": "",
-   "vendor": "Alibaba",
-   "date": "2026-11-16",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 68.9
+   "score": 70.3
   },
   {
    "slug": "minimax-m-4",
@@ -215,7 +189,33 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 68.8
+   "score": 69.3
+  },
+  {
+   "slug": "gpt-6-1-terra",
+   "rank": 0,
+   "name": "",
+   "vendor": "OpenAI",
+   "date": "2026-10-26",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 69.3
+  },
+  {
+   "slug": "qwen-4-max",
+   "rank": 0,
+   "name": "",
+   "vendor": "Alibaba",
+   "date": "2026-11-16",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 69.1
   },
   {
    "slug": "claude-fable-5",
@@ -228,20 +228,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 68.8
-  },
-  {
-   "slug": "muse-wonder",
-   "rank": 0,
-   "name": "",
-   "vendor": "Meta",
-   "date": "2026-10-12",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 68.3
+   "score": 68.7
   },
   {
    "slug": "muse-ember-1-1",
@@ -254,7 +241,20 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 68.3
+   "score": 68.6
+  },
+  {
+   "slug": "muse-wonder",
+   "rank": 0,
+   "name": "",
+   "vendor": "Meta",
+   "date": "2026-10-12",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 68.4
   },
   {
    "slug": "kimi-k-3-1-pro",
@@ -267,7 +267,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.9
+   "score": 68.1
   },
   {
    "slug": "gpt-5-6-sol",
@@ -280,20 +280,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.7
-  },
-  {
-   "slug": "glm-5-4",
-   "rank": 0,
-   "name": "",
-   "vendor": "Z.ai",
-   "date": "2026-12-02",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 67.1
+   "score": 67.6
   },
   {
    "slug": "gpt-6-sol",
@@ -306,7 +293,20 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.0
+   "score": 67.3
+  },
+  {
+   "slug": "glm-5-4",
+   "rank": 0,
+   "name": "",
+   "vendor": "Z.ai",
+   "date": "2026-12-02",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 67.2
   },
   {
    "slug": "hy-4",
@@ -319,7 +319,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.5
+   "score": 66.7
   },
   {
    "slug": "deepseek-v-4-1-flash-1017",
@@ -332,7 +332,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.3
+   "score": 66.4
   },
   {
    "slug": "muse-ember",
@@ -345,7 +345,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 65.5
+   "score": 65.6
   },
   {
    "slug": "muse-spark-1-3",
@@ -358,7 +358,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.7
+   "score": 64.8
   },
   {
    "slug": "amazon-ergo",
@@ -371,7 +371,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.6
+   "score": 64.7
   },
   {
    "slug": "glm-5-3",
@@ -384,7 +384,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.3
+   "score": 64.4
   },
   {
    "slug": "grok-4-7",
@@ -397,7 +397,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.2
+   "score": 64.3
   },
   {
    "slug": "qwen-3-8-max-0902",
@@ -410,20 +410,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.1
-  },
-  {
-   "slug": "gpt-5-5",
-   "rank": 0,
-   "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-04-23",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 63.5
+   "score": 64.2
   },
   {
    "slug": "gemini-3-8-flash",
@@ -436,20 +423,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.5
-  },
-  {
-   "slug": "qwen-3-8-max",
-   "rank": 0,
-   "name": "",
-   "vendor": "Alibaba",
-   "date": "2026-08-03",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 63.5
+   "score": 63.6
   },
   {
    "slug": "claude-haiku-5-5",
@@ -462,7 +436,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.4
+   "score": 63.5
   },
   {
    "slug": "mimo-v-2-6-pro",
@@ -475,7 +449,33 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
+   "score": 63.4
+  },
+  {
+   "slug": "gpt-5-5",
+   "rank": 0,
+   "name": "",
+   "vendor": "OpenAI",
+   "date": "2026-04-23",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
    "score": 63.3
+  },
+  {
+   "slug": "qwen-3-8-max",
+   "rank": 0,
+   "name": "",
+   "vendor": "Alibaba",
+   "date": "2026-08-03",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 63.2
   },
   {
    "slug": "gpt-5-6-terra",
@@ -488,7 +488,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.0
+   "score": 62.9
   },
   {
    "slug": "kimi-k-3",
@@ -501,7 +501,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.8
+   "score": 62.9
   },
   {
    "slug": "inkling-2-small",
@@ -514,7 +514,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.7
+   "score": 62.8
   },
   {
    "slug": "deepseek-v-4-1-flash",
@@ -540,7 +540,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.4
+   "score": 62.3
   },
   {
    "slug": "grok-4-6",
@@ -553,7 +553,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.3
+   "score": 62.1
   },
   {
    "slug": "claude-opus-4-8",
@@ -566,7 +566,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.2
+   "score": 61.9
   },
   {
    "slug": "step-5-preview",
@@ -579,20 +579,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 60.9
-  },
-  {
-   "slug": "gemini-3-7-flash",
-   "rank": 0,
-   "name": "",
-   "vendor": "Google",
-   "date": "2026-08-13",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 60.9
+   "score": 61.1
   },
   {
    "slug": "qwen-3-8-flash-next",
@@ -605,7 +592,20 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 60.9
+   "score": 61.0
+  },
+  {
+   "slug": "gemini-3-7-flash",
+   "rank": 0,
+   "name": "",
+   "vendor": "Google",
+   "date": "2026-08-13",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 61.0
   },
   {
    "slug": "minimax-m-3-1-flash",
@@ -618,7 +618,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 60.3
+   "score": 60.4
   },
   {
    "slug": "glm-5-3-flash",
@@ -644,7 +644,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 59.8
+   "score": 59.9
   },
   {
    "slug": "mimo-v-2-6-flash",
@@ -657,12 +657,12 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 59.7
+   "score": 59.8
   }
  ],
  "resets": {
   "stats": {
-   "近 90 天额度重置": "17 次",
+   "近 90 天额度重置": "16 次",
    "近 90 天发重置卡": "9 次",
    "通常间隔": "2 天",
    "上次额度重置": "12月3日"
