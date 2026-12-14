@@ -1,14 +1,27 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/13 22:03:01",
- "verified": "2026-12-12",
+ "updated": "2026/12/14 23:10:05",
+ "verified": "2026-12-14",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
   "freeTokens": "https://aihot.news/free-tokens"
  },
  "leaderboard": [
+  {
+   "slug": "gpt-6-3-astra",
+   "rank": 0,
+   "name": "",
+   "vendor": "OpenAI",
+   "date": "2026-12-11",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 77.4
+  },
   {
    "slug": "claude-fable-5-2",
    "rank": 0,
@@ -21,19 +34,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 76.9
-  },
-  {
-   "slug": "gpt-6-3-astra",
-   "rank": 0,
-   "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-12-11",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 76.2
   },
   {
    "slug": "gemini-4-neon",
@@ -98,7 +98,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.1
+   "score": 72.2
   },
   {
    "slug": "claude-sonnet-5-5",
@@ -137,7 +137,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 71.3
+   "score": 71.4
   },
   {
    "slug": "gpt-6-2-sol",
@@ -163,7 +163,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 70.9
+   "score": 71.0
   },
   {
    "slug": "gemini-4-argon",
@@ -332,7 +332,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 65.9
+   "score": 66.0
   },
   {
    "slug": "hy-4",
@@ -631,7 +631,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 60.2
+   "score": 60.3
   },
   {
    "slug": "glm-5-3-flash",
