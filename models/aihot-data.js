@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/14 23:10:05",
- "verified": "2026-12-14",
+ "updated": "2026/12/16 03:57:52",
+ "verified": "2026-12-15",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -20,7 +20,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 77.4
+   "score": 78.3
   },
   {
    "slug": "claude-fable-5-2",
@@ -111,7 +111,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.1
+   "score": 72.2
   },
   {
    "slug": "claude-fable-5-1",
@@ -231,6 +231,19 @@ window.AIHOT = {
    "score": 67.9
   },
   {
+   "slug": "gpt-5-6-sol",
+   "rank": 0,
+   "name": "",
+   "vendor": "OpenAI",
+   "date": "2026-07-09",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 67.7
+  },
+  {
    "slug": "qwen-4-max",
    "rank": 0,
    "name": "",
@@ -268,19 +281,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 67.4
-  },
-  {
-   "slug": "gpt-5-6-sol",
-   "rank": 0,
-   "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-07-09",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 67.2
   },
   {
    "slug": "muse-ember-1-1",
@@ -387,6 +387,19 @@ window.AIHOT = {
    "score": 64.4
   },
   {
+   "slug": "deepseek-v-4-1-flash",
+   "rank": 0,
+   "name": "",
+   "vendor": "DeepSeek",
+   "date": "2026-09-10",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 64.4
+  },
+  {
    "slug": "amazon-ergo",
    "rank": 0,
    "name": "",
@@ -410,7 +423,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.2
+   "score": 64.1
   },
   {
    "slug": "glm-5-3",
@@ -437,19 +450,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 63.9
-  },
-  {
-   "slug": "deepseek-v-4-1-flash",
-   "rank": 0,
-   "name": "",
-   "vendor": "DeepSeek",
-   "date": "2026-09-10",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 63.8
   },
   {
    "slug": "gpt-5-5",
@@ -540,7 +540,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.6
+   "score": 62.5
   },
   {
    "slug": "grok-4-6",
@@ -662,10 +662,10 @@ window.AIHOT = {
  ],
  "resets": {
   "stats": {
-   "近 90 天额度重置": "17 次",
+   "近 90 天额度重置": "18 次",
    "近 90 天发重置卡": "9 次",
    "通常间隔": "2 天",
-   "上次额度重置": "12月12日"
+   "上次额度重置": "12月15日"
   },
   "events": [
    {
@@ -688,9 +688,20 @@ window.AIHOT = {
      "额度重置"
     ],
     "url": "https://aihot.news/codex-reset/history/2026-12-12"
+   },
+   {
+    "date": "2026-12-15",
+    "types": [
+     "额度重置"
+    ],
+    "url": "https://aihot.news/codex-reset/history/2026-12-15"
    }
   ],
   "history": [
+   {
+    "date": "2026-12-15",
+    "url": "https://aihot.news/codex-reset/history/2026-12-15"
+   },
    {
     "date": "2026-12-12",
     "url": "https://aihot.news/codex-reset/history/2026-12-12"
@@ -954,6 +965,10 @@ window.AIHOT = {
    {
     "date": "2026-12-12",
     "url": "https://aihot.news/codex-reset/history/2026-12-12"
+   },
+   {
+    "date": "2026-12-15",
+    "url": "https://aihot.news/codex-reset/history/2026-12-15"
    }
   ],
   "notice": {
