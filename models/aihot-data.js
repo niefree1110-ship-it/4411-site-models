@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/19 13:52:53",
- "verified": "2026-12-18",
+ "updated": "2026/12/20 13:50:28",
+ "verified": "2026-12-20",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -231,11 +231,11 @@ window.AIHOT = {
    "score": 68.4
   },
   {
-   "slug": "qwen-4-max",
+   "slug": "kimi-k-3-1-pro",
    "rank": 0,
    "name": "",
-   "vendor": "Alibaba",
-   "date": "2026-11-16",
+   "vendor": "Moonshot AI",
+   "date": "2026-10-23",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -244,11 +244,11 @@ window.AIHOT = {
    "score": 67.9
   },
   {
-   "slug": "kimi-k-3-1-pro",
+   "slug": "qwen-4-max",
    "rank": 0,
    "name": "",
-   "vendor": "Moonshot AI",
-   "date": "2026-10-23",
+   "vendor": "Alibaba",
+   "date": "2026-11-16",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -462,7 +462,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.1
+   "score": 64.0
   },
   {
    "slug": "qwen-3-8-max-0902",
@@ -595,11 +595,11 @@ window.AIHOT = {
    "score": 62.5
   },
   {
-   "slug": "mimo-v-2-6-pro",
+   "slug": "grok-4-6",
    "rank": 0,
    "name": "",
-   "vendor": "Xiaomi",
-   "date": "2026-09-21",
+   "vendor": "xAI",
+   "date": "2026-08-12",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -608,11 +608,11 @@ window.AIHOT = {
    "score": 62.4
   },
   {
-   "slug": "grok-4-6",
+   "slug": "mimo-v-2-6-pro",
    "rank": 0,
    "name": "",
-   "vendor": "xAI",
-   "date": "2026-08-12",
+   "vendor": "Xiaomi",
+   "date": "2026-09-21",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -644,7 +644,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.2
+   "score": 62.1
   },
   {
    "slug": "qwen-3-8-flash-next",
@@ -662,10 +662,10 @@ window.AIHOT = {
  ],
  "resets": {
   "stats": {
-   "近 90 天额度重置": "18 次",
+   "近 90 天额度重置": "19 次",
    "近 90 天发重置卡": "9 次",
-   "通常间隔": "2 天",
-   "上次额度重置": "12月15日"
+   "通常间隔": "2.2 天",
+   "上次额度重置": "12月20日"
   },
   "events": [
    {
@@ -695,9 +695,20 @@ window.AIHOT = {
      "额度重置"
     ],
     "url": "https://aihot.news/codex-reset/history/2026-12-15"
+   },
+   {
+    "date": "2026-12-20",
+    "types": [
+     "额度重置"
+    ],
+    "url": "https://aihot.news/codex-reset/history/2026-12-20"
    }
   ],
   "history": [
+   {
+    "date": "2026-12-20",
+    "url": "https://aihot.news/codex-reset/history/2026-12-20"
+   },
    {
     "date": "2026-12-15",
     "url": "https://aihot.news/codex-reset/history/2026-12-15"
@@ -969,6 +980,10 @@ window.AIHOT = {
    {
     "date": "2026-12-15",
     "url": "https://aihot.news/codex-reset/history/2026-12-15"
+   },
+   {
+    "date": "2026-12-20",
+    "url": "https://aihot.news/codex-reset/history/2026-12-20"
    }
   ],
   "notice": {
