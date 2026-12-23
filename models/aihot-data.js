@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/22 15:14:50",
- "verified": "2026-12-22",
+ "updated": "2026/12/23 14:49:42",
+ "verified": "2026-12-23",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -20,7 +20,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 78.8
+   "score": 78.9
   },
   {
    "slug": "gpt-6-3-astra",
@@ -59,7 +59,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.6
+   "score": 75.7
   },
   {
    "slug": "gemini-4-neon",
@@ -101,6 +101,19 @@ window.AIHOT = {
    "score": 73.8
   },
   {
+   "slug": "gemini-helium",
+   "rank": 0,
+   "name": "",
+   "vendor": "Google",
+   "date": "2026-12-18",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 73.6
+  },
+  {
    "slug": "gpt-6-2-astra",
    "rank": 0,
    "name": "",
@@ -111,7 +124,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.9
+   "score": 73.0
   },
   {
    "slug": "gpt-6-astra",
@@ -124,7 +137,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.2
+   "score": 72.3
   },
   {
    "slug": "claude-fable-5-1",
@@ -218,6 +231,19 @@ window.AIHOT = {
    "score": 70.0
   },
   {
+   "slug": "kimi-k-3-2-flash",
+   "rank": 0,
+   "name": "",
+   "vendor": "Moonshot AI",
+   "date": "2026-12-21",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 69.9
+  },
+  {
    "slug": "gpt-6-1-terra",
    "rank": 0,
    "name": "",
@@ -257,19 +283,6 @@ window.AIHOT = {
    "score": 68.4
   },
   {
-   "slug": "kimi-k-3-1-pro",
-   "rank": 0,
-   "name": "",
-   "vendor": "Moonshot AI",
-   "date": "2026-10-23",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 67.9
-  },
-  {
    "slug": "qwen-4-max",
    "rank": 0,
    "name": "",
@@ -283,6 +296,19 @@ window.AIHOT = {
    "score": 67.9
   },
   {
+   "slug": "kimi-k-3-1-pro",
+   "rank": 0,
+   "name": "",
+   "vendor": "Moonshot AI",
+   "date": "2026-10-23",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 67.8
+  },
+  {
    "slug": "minimax-m-4",
    "rank": 0,
    "name": "",
@@ -293,7 +319,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.5
+   "score": 67.6
   },
   {
    "slug": "gpt-5-6-sol",
@@ -306,7 +332,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.4
+   "score": 67.5
   },
   {
    "slug": "muse-wonder",
@@ -320,19 +346,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 67.4
-  },
-  {
-   "slug": "mistral-5-flash",
-   "rank": 0,
-   "name": "",
-   "vendor": "Mistral AI",
-   "date": "2026-12-17",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 66.6
   },
   {
    "slug": "muse-ember-1-1",
@@ -358,7 +371,20 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.4
+   "score": 66.5
+  },
+  {
+   "slug": "mistral-5-flash",
+   "rank": 0,
+   "name": "",
+   "vendor": "Mistral AI",
+   "date": "2026-12-17",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 66.5
   },
   {
    "slug": "deepseek-v-4-1-flash-1017",
@@ -384,7 +410,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.1
+   "score": 66.2
   },
   {
    "slug": "hy-4",
@@ -478,6 +504,19 @@ window.AIHOT = {
    "score": 64.5
   },
   {
+   "slug": "muse-ember",
+   "rank": 0,
+   "name": "",
+   "vendor": "Meta",
+   "date": "2026-11-09",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 64.1
+  },
+  {
    "slug": "qwen-3-8-max-0902",
    "rank": 0,
    "name": "",
@@ -491,17 +530,17 @@ window.AIHOT = {
    "score": 64.1
   },
   {
-   "slug": "muse-ember",
+   "slug": "muse-glimmer-1-5",
    "rank": 0,
    "name": "",
    "vendor": "Meta",
-   "date": "2026-11-09",
+   "date": "2026-12-18",
    "evals": 0,
    "coverage": 0,
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.1
+   "score": 63.8
   },
   {
    "slug": "kimi-k-3",
@@ -517,17 +556,17 @@ window.AIHOT = {
    "score": 63.7
   },
   {
-   "slug": "muse-glimmer-1-5",
+   "slug": "deepseek-v-4-1-flash",
    "rank": 0,
    "name": "",
-   "vendor": "Meta",
-   "date": "2026-12-18",
+   "vendor": "DeepSeek",
+   "date": "2026-09-10",
    "evals": 0,
    "coverage": 0,
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.7
+   "score": 63.6
   },
   {
    "slug": "qwen-3-8-max",
@@ -548,19 +587,6 @@ window.AIHOT = {
    "name": "",
    "vendor": "OpenAI",
    "date": "2026-04-23",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 63.5
-  },
-  {
-   "slug": "deepseek-v-4-1-flash",
-   "rank": 0,
-   "name": "",
-   "vendor": "DeepSeek",
-   "date": "2026-09-10",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -592,7 +618,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.2
+   "score": 63.3
   },
   {
    "slug": "inkling-2-small",
@@ -605,7 +631,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.2
+   "score": 63.3
   },
   {
    "slug": "claude-opus-4-8",
@@ -618,7 +644,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 62.8
+   "score": 62.7
   },
   {
    "slug": "hy-4-preview",
@@ -632,32 +658,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 62.6
-  },
-  {
-   "slug": "grok-4-6",
-   "rank": 0,
-   "name": "",
-   "vendor": "xAI",
-   "date": "2026-08-12",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 62.4
-  },
-  {
-   "slug": "mimo-v-2-6-pro",
-   "rank": 0,
-   "name": "",
-   "vendor": "Xiaomi",
-   "date": "2026-09-21",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 62.4
   }
  ],
  "resets": {
