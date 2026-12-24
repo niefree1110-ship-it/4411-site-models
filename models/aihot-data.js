@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/23 14:49:42",
- "verified": "2026-12-23",
+ "updated": "2026/12/24 14:58:11",
+ "verified": "2026-12-24",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -20,7 +20,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 78.9
+   "score": 79.2
   },
   {
    "slug": "gpt-6-3-astra",
@@ -59,7 +59,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.7
+   "score": 75.8
   },
   {
    "slug": "gemini-4-neon",
@@ -85,7 +85,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 74.3
+   "score": 74.4
   },
   {
    "slug": "claude-opus-5-5",
@@ -98,7 +98,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 73.8
+   "score": 73.9
   },
   {
    "slug": "gemini-helium",
@@ -111,7 +111,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 73.6
+   "score": 73.7
   },
   {
    "slug": "gpt-6-2-astra",
@@ -163,7 +163,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 71.8
+   "score": 71.9
   },
   {
    "slug": "gpt-6-2-sol",
@@ -189,7 +189,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 71.7
+   "score": 71.8
   },
   {
    "slug": "gpt-6-1-sol",
@@ -202,7 +202,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 70.9
+   "score": 71.0
   },
   {
    "slug": "claude-opus-5",
@@ -231,24 +231,24 @@ window.AIHOT = {
    "score": 70.0
   },
   {
-   "slug": "kimi-k-3-2-flash",
-   "rank": 0,
-   "name": "",
-   "vendor": "Moonshot AI",
-   "date": "2026-12-21",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 69.9
-  },
-  {
    "slug": "gpt-6-1-terra",
    "rank": 0,
    "name": "",
    "vendor": "OpenAI",
    "date": "2026-10-26",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 69.3
+  },
+  {
+   "slug": "kimi-k-3-2-flash",
+   "rank": 0,
+   "name": "",
+   "vendor": "Moonshot AI",
+   "date": "2026-12-21",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -267,7 +267,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 69.1
+   "score": 69.3
   },
   {
    "slug": "claude-fable-5",
@@ -553,7 +553,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.7
+   "score": 63.8
   },
   {
    "slug": "deepseek-v-4-1-flash",
@@ -608,11 +608,11 @@ window.AIHOT = {
    "score": 63.4
   },
   {
-   "slug": "gpt-5-6-terra",
+   "slug": "inkling-2-small",
    "rank": 0,
    "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-07-09",
+   "vendor": "Thinking Machines Lab",
+   "date": "2026-11-05",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -621,11 +621,11 @@ window.AIHOT = {
    "score": 63.3
   },
   {
-   "slug": "inkling-2-small",
+   "slug": "gpt-5-6-terra",
    "rank": 0,
    "name": "",
-   "vendor": "Thinking Machines Lab",
-   "date": "2026-11-05",
+   "vendor": "OpenAI",
+   "date": "2026-07-09",
    "evals": 0,
    "coverage": 0,
    "cache": null,
