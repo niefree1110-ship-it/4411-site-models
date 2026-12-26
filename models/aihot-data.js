@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/25 15:18:12",
- "verified": "2026-12-24",
+ "updated": "2026/12/26 14:55:30",
+ "verified": "2026-12-25",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -319,7 +319,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.6
+   "score": 67.5
   },
   {
    "slug": "gpt-5-6-sol",
@@ -410,7 +410,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.2
+   "score": 66.1
   },
   {
    "slug": "hy-4",
@@ -501,7 +501,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.5
+   "score": 64.4
   },
   {
    "slug": "muse-ember",
@@ -553,7 +553,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.8
+   "score": 63.7
   },
   {
    "slug": "deepseek-v-4-1-flash",
@@ -665,7 +665,7 @@ window.AIHOT = {
    "近 90 天额度重置": "19 次",
    "近 90 天发重置卡": "8 次",
    "通常间隔": "2.2 天",
-   "上次额度重置": "12月20日"
+   "上次额度重置": "12月26日"
   },
   "events": [
    {
@@ -705,6 +705,10 @@ window.AIHOT = {
    }
   ],
   "history": [
+   {
+    "date": "2026-12-26",
+    "url": "https://aihot.news/codex-reset/history/2026-12-26"
+   },
    {
     "date": "2026-12-20",
     "url": "https://aihot.news/codex-reset/history/2026-12-20"
@@ -984,11 +988,15 @@ window.AIHOT = {
    {
     "date": "2026-12-20",
     "url": "https://aihot.news/codex-reset/history/2026-12-20"
+   },
+   {
+    "date": "2026-12-26",
+    "url": "https://aihot.news/codex-reset/history/2026-12-26"
    }
   ],
   "notice": {
    "title": "等待重置卡到账",
-   "window": "以官方公告为准",
+   "window": "今天 05:00–08:00",
    "quote": "",
    "note": "模型推算：原话只说周四；参考以往重置多在太平洋时间傍晚落地。原帖未说明适用范围，卡片余额以 Codex 内显示为准。"
   }
