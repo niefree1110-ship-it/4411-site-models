@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/26 14:55:30",
- "verified": "2026-12-25",
+ "updated": "2026/12/27 14:47:31",
+ "verified": "2026-12-27",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -33,7 +33,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 78.0
+   "score": 77.9
   },
   {
    "slug": "claude-fable-5-2",
@@ -72,7 +72,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.4
+   "score": 75.3
   },
   {
    "slug": "gemini-4-carbon",
@@ -306,7 +306,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.8
+   "score": 67.7
   },
   {
    "slug": "minimax-m-4",
@@ -345,20 +345,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.4
-  },
-  {
-   "slug": "muse-ember-1-1",
-   "rank": 0,
-   "name": "",
-   "vendor": "Meta",
-   "date": "2026-12-08",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 66.6
+   "score": 67.3
   },
   {
    "slug": "mistral-5-flash",
@@ -371,7 +358,20 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.6
+   "score": 66.9
+  },
+  {
+   "slug": "muse-ember-1-1",
+   "rank": 0,
+   "name": "",
+   "vendor": "Meta",
+   "date": "2026-12-08",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 66.5
   },
   {
    "slug": "gpt-6-sol",
@@ -397,7 +397,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.4
+   "score": 66.3
   },
   {
    "slug": "step-5",
@@ -436,7 +436,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 65.7
+   "score": 65.6
   },
   {
    "slug": "glm-5-4",
@@ -530,24 +530,24 @@ window.AIHOT = {
    "score": 64.0
   },
   {
-   "slug": "muse-glimmer-1-5",
-   "rank": 0,
-   "name": "",
-   "vendor": "Meta",
-   "date": "2026-12-18",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 63.8
-  },
-  {
    "slug": "kimi-k-3",
    "rank": 0,
    "name": "",
    "vendor": "Moonshot AI",
    "date": "2026-07-16",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 63.7
+  },
+  {
+   "slug": "muse-glimmer-1-5",
+   "rank": 0,
+   "name": "",
+   "vendor": "Meta",
+   "date": "2026-12-18",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -569,11 +569,11 @@ window.AIHOT = {
    "score": 63.6
   },
   {
-   "slug": "qwen-3-8-max",
+   "slug": "gpt-5-5",
    "rank": 0,
    "name": "",
-   "vendor": "Alibaba",
-   "date": "2026-08-03",
+   "vendor": "OpenAI",
+   "date": "2026-04-23",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -582,11 +582,11 @@ window.AIHOT = {
    "score": 63.5
   },
   {
-   "slug": "gpt-5-5",
+   "slug": "qwen-3-8-max",
    "rank": 0,
    "name": "",
-   "vendor": "OpenAI",
-   "date": "2026-04-23",
+   "vendor": "Alibaba",
+   "date": "2026-08-03",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -631,7 +631,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.3
+   "score": 63.2
   },
   {
    "slug": "claude-opus-4-8",
@@ -662,10 +662,10 @@ window.AIHOT = {
  ],
  "resets": {
   "stats": {
-   "近 90 天额度重置": "19 次",
-   "近 90 天发重置卡": "8 次",
-   "通常间隔": "2.2 天",
-   "上次额度重置": "12月26日"
+   "自动重置": "16 轮",
+   "发重置卡": "6 轮",
+   "自动重置间隔中位数": "3 天",
+   "上次自动重置": "12月27日"
   },
   "events": [
    {
@@ -690,21 +690,25 @@ window.AIHOT = {
     "url": "https://aihot.news/codex-reset/history/2026-12-12"
    },
    {
-    "date": "2026-12-15",
-    "types": [
-     "额度重置"
-    ],
-    "url": "https://aihot.news/codex-reset/history/2026-12-15"
-   },
-   {
     "date": "2026-12-20",
     "types": [
      "额度重置"
     ],
     "url": "https://aihot.news/codex-reset/history/2026-12-20"
+   },
+   {
+    "date": "2026-12-27",
+    "types": [
+     "额度重置"
+    ],
+    "url": "https://aihot.news/codex-reset/history/2026-12-27"
    }
   ],
   "history": [
+   {
+    "date": "2026-12-27",
+    "url": "https://aihot.news/codex-reset/history/2026-12-27"
+   },
    {
     "date": "2026-12-26",
     "url": "https://aihot.news/codex-reset/history/2026-12-26"
@@ -762,12 +766,12 @@ window.AIHOT = {
     "url": "https://aihot.news/codex-reset/history/2026-10-25"
    },
    {
-    "date": "2026-10-23",
-    "url": "https://aihot.news/codex-reset/history/2026-10-23"
+    "date": "2026-10-24",
+    "url": "https://aihot.news/codex-reset/history/2026-10-24"
    },
    {
-    "date": "2026-10-22",
-    "url": "https://aihot.news/codex-reset/history/2026-10-22"
+    "date": "2026-10-23",
+    "url": "https://aihot.news/codex-reset/history/2026-10-23"
    },
    {
     "date": "2026-10-20",
@@ -934,6 +938,10 @@ window.AIHOT = {
     "url": "https://aihot.news/codex-reset/history/2026-06-28"
    },
    {
+    "date": "2026-06-27",
+    "url": "https://aihot.news/codex-reset/history/2026-06-27"
+   },
+   {
     "date": "2026-06-18",
     "url": "https://aihot.news/codex-reset/history/2026-06-18"
    },
@@ -992,11 +1000,15 @@ window.AIHOT = {
    {
     "date": "2026-12-26",
     "url": "https://aihot.news/codex-reset/history/2026-12-26"
+   },
+   {
+    "date": "2026-12-27",
+    "url": "https://aihot.news/codex-reset/history/2026-12-27"
    }
   ],
   "notice": {
    "title": "等待重置卡到账",
-   "window": "今天 05:00–08:00",
+   "window": "以官方公告为准",
    "quote": "",
    "note": "模型推算：原话只说周四；参考以往重置多在太平洋时间傍晚落地。原帖未说明适用范围，卡片余额以 Codex 内显示为准。"
   }
