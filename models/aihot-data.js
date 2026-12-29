@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/28 15:39:43",
- "verified": "2026-12-28",
+ "updated": "2026/12/29 15:51:15",
+ "verified": "2026-12-29",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -20,7 +20,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 78.7
+   "score": 78.8
   },
   {
    "slug": "gpt-6-3-astra",
@@ -72,7 +72,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.4
+   "score": 75.5
   },
   {
    "slug": "gemini-4-carbon",
@@ -254,7 +254,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 69.3
+   "score": 69.2
   },
   {
    "slug": "deepseek-v-4-1-flash-1214",
@@ -475,7 +475,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.8
+   "score": 64.9
   },
   {
    "slug": "claude-haiku-5-5",
@@ -548,19 +548,6 @@ window.AIHOT = {
    "name": "",
    "vendor": "Moonshot AI",
    "date": "2026-07-16",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 63.7
-  },
-  {
-   "slug": "muse-glimmer-1-5",
-   "rank": 0,
-   "name": "",
-   "vendor": "Meta",
-   "date": "2026-12-18",
    "evals": 0,
    "coverage": 0,
    "cache": null,
@@ -647,6 +634,19 @@ window.AIHOT = {
    "score": 63.2
   },
   {
+   "slug": "muse-glimmer-1-5",
+   "rank": 0,
+   "name": "",
+   "vendor": "Meta",
+   "date": "2026-12-18",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 63.2
+  },
+  {
    "slug": "claude-opus-4-8",
    "rank": 0,
    "name": "",
@@ -662,13 +662,17 @@ window.AIHOT = {
  ],
  "resets": {
   "stats": {
-   "自动重置": "19 次",
-   "发放重置卡": "7 次",
-   "自动重置间隔中位数": "2.5 天",
-   "上次自动重置": "12月27日"
+   "自动重置": "20 次",
+   "发放重置卡": "6 次",
+   "自动重置间隔中位数": "2.4 天",
+   "上次自动重置": "12月29日"
   },
   "events": [],
   "history": [
+   {
+    "date": "2026-12-29",
+    "url": "https://aihot.news/codex-reset/history/2026-12-29"
+   },
    {
     "date": "2026-12-28",
     "url": "https://aihot.news/codex-reset/history/2026-12-28"
@@ -980,6 +984,10 @@ window.AIHOT = {
    {
     "date": "2026-12-28",
     "url": "https://aihot.news/codex-reset/history/2026-12-28"
+   },
+   {
+    "date": "2026-12-29",
+    "url": "https://aihot.news/codex-reset/history/2026-12-29"
    }
   ],
   "notice": {
