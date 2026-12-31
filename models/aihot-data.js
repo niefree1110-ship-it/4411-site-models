@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/30 15:33:06",
- "verified": "2026-12-29",
+ "updated": "2026/12/31 15:37:43",
+ "verified": "2026-12-31",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -124,7 +124,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 72.9
+   "score": 73.0
   },
   {
    "slug": "claude-fable-5-1",
@@ -176,7 +176,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 71.8
+   "score": 71.7
   },
   {
    "slug": "gpt-6-2-sol",
@@ -319,7 +319,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 67.7
+   "score": 67.8
   },
   {
    "slug": "minimax-m-4",
@@ -670,6 +670,10 @@ window.AIHOT = {
   "events": [],
   "history": [
    {
+    "date": "2026-12-31",
+    "url": "https://aihot.news/codex-reset/history/2026-12-31"
+   },
+   {
     "date": "2026-12-30",
     "url": "https://aihot.news/codex-reset/history/2026-12-30"
    },
@@ -996,6 +1000,10 @@ window.AIHOT = {
    {
     "date": "2026-12-30",
     "url": "https://aihot.news/codex-reset/history/2026-12-30"
+   },
+   {
+    "date": "2026-12-31",
+    "url": "https://aihot.news/codex-reset/history/2026-12-31"
    }
   ],
   "notice": {
