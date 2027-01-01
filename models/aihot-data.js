@@ -1,8 +1,8 @@
 /* 4411.site 模型工作台 · aihot.news 数据快照
    由 build.py 自动生成，请勿手改。下级页面统一引用本文件。 */
 window.AIHOT = {
- "updated": "2026/12/31 15:37:43",
- "verified": "2026-12-31",
+ "updated": "2027/01/01 15:49:41",
+ "verified": "2027-01-01",
  "sources": {
   "leaderboard": "https://aihot.news/leaderboard",
   "resets": "https://aihot.news/resets",
@@ -20,7 +20,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 79.1
+   "score": 79.2
   },
   {
    "slug": "gpt-6-3-astra",
@@ -33,7 +33,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 77.7
+   "score": 77.8
   },
   {
    "slug": "claude-fable-5-2",
@@ -46,7 +46,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 77.6
+   "score": 77.7
   },
   {
    "slug": "gemini-4-neon",
@@ -59,7 +59,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.6
+   "score": 75.7
   },
   {
    "slug": "claude-sonnet-5-6",
@@ -72,7 +72,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 75.5
+   "score": 75.6
   },
   {
    "slug": "gemini-4-carbon",
@@ -111,7 +111,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 73.6
+   "score": 73.7
   },
   {
    "slug": "gpt-6-2-astra",
@@ -244,6 +244,19 @@ window.AIHOT = {
    "score": 69.5
   },
   {
+   "slug": "kimi-k-3-2-flash",
+   "rank": 0,
+   "name": "",
+   "vendor": "Moonshot AI",
+   "date": "2026-12-21",
+   "evals": 0,
+   "coverage": 0,
+   "cache": null,
+   "input": null,
+   "output": null,
+   "score": 68.9
+  },
+  {
    "slug": "deepseek-v-4-1-flash-1214",
    "rank": 0,
    "name": "",
@@ -268,19 +281,6 @@ window.AIHOT = {
    "input": null,
    "output": null,
    "score": 68.0
-  },
-  {
-   "slug": "kimi-k-3-2-flash",
-   "rank": 0,
-   "name": "",
-   "vendor": "Moonshot AI",
-   "date": "2026-12-21",
-   "evals": 0,
-   "coverage": 0,
-   "cache": null,
-   "input": null,
-   "output": null,
-   "score": 67.9
   },
   {
    "slug": "kimi-k-3-1-pro",
@@ -358,7 +358,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.7
+   "score": 66.8
   },
   {
    "slug": "gpt-6-sol",
@@ -384,7 +384,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.3
+   "score": 66.4
   },
   {
    "slug": "deepseek-v-4-1-flash-1017",
@@ -410,7 +410,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 66.0
+   "score": 66.1
   },
   {
    "slug": "hy-4",
@@ -449,7 +449,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 65.2
+   "score": 65.3
   },
   {
    "slug": "grok-4-7",
@@ -475,7 +475,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 64.8
+   "score": 64.9
   },
   {
    "slug": "claude-haiku-5-5",
@@ -618,7 +618,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.2
+   "score": 63.3
   },
   {
    "slug": "grok-4-6",
@@ -644,7 +644,7 @@ window.AIHOT = {
    "cache": null,
    "input": null,
    "output": null,
-   "score": 63.1
+   "score": 63.2
   },
   {
    "slug": "claude-opus-4-8",
@@ -664,14 +664,14 @@ window.AIHOT = {
   "stats": {
    "自动重置": "21 次",
    "发放重置卡": "6 次",
-   "自动重置间隔中位数": "2.2 天",
-   "上次自动重置": "12月30日"
+   "自动重置间隔中位数": "2.1 天",
+   "上次自动重置": "1月1日"
   },
   "events": [],
   "history": [
    {
-    "date": "2026-12-31",
-    "url": "https://aihot.news/codex-reset/history/2026-12-31"
+    "date": "2027-01-01",
+    "url": "https://aihot.news/codex-reset/history/2027-01-01"
    },
    {
     "date": "2026-12-30",
@@ -962,34 +962,6 @@ window.AIHOT = {
     "url": "https://aihot.news/codex-reset/history/2026-04-17"
    },
    {
-    "date": "2026-12-02",
-    "url": "https://aihot.news/codex-reset/history/2026-12-02"
-   },
-   {
-    "date": "2026-12-03",
-    "url": "https://aihot.news/codex-reset/history/2026-12-03"
-   },
-   {
-    "date": "2026-12-12",
-    "url": "https://aihot.news/codex-reset/history/2026-12-12"
-   },
-   {
-    "date": "2026-12-15",
-    "url": "https://aihot.news/codex-reset/history/2026-12-15"
-   },
-   {
-    "date": "2026-12-20",
-    "url": "https://aihot.news/codex-reset/history/2026-12-20"
-   },
-   {
-    "date": "2026-12-26",
-    "url": "https://aihot.news/codex-reset/history/2026-12-26"
-   },
-   {
-    "date": "2026-12-27",
-    "url": "https://aihot.news/codex-reset/history/2026-12-27"
-   },
-   {
     "date": "2026-12-28",
     "url": "https://aihot.news/codex-reset/history/2026-12-28"
    },
@@ -1002,8 +974,8 @@ window.AIHOT = {
     "url": "https://aihot.news/codex-reset/history/2026-12-30"
    },
    {
-    "date": "2026-12-31",
-    "url": "https://aihot.news/codex-reset/history/2026-12-31"
+    "date": "2027-01-01",
+    "url": "https://aihot.news/codex-reset/history/2027-01-01"
    }
   ],
   "notice": {
